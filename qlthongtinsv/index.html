@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý thông tin sinh viên</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>QUẢN LÝ THÔNG TIN SINH VIÊN</h1>
+
+        <div class="buttons">
+            <button onclick="thongBao()">Thông báo</button>
+            <button onclick="nhapSinhVien()">Nhập sinh viên</button>
+            <button onclick="xoaSinhVien()">Xóa sinh viên</button>
+        </div>
+
+        <h2>Danh sách sinh viên</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>STT</th>
+                    <th>Mã sinh viên</th>
+                    <th>Họ tên</th>
+                    <th>Lớp</th>
+                    <th>Điểm trung bình</th>
+                </tr>
+            </thead>
+
+            <tbody id="danhSach">
+                <tr>
+                    <td>1</td>
+                    <td>SV001</td>
+                    <td>Nguyễn Văn An</td>
+                    <td>TTHUD26</td>
+                    <td>8.5</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>SV002</td>
+                    <td>Trần Thị Bình</td>
+                    <td>TTHUD26</td>
+                    <td>7.5</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>SV003</td>
+                    <td>Lê Văn Cường</td>
+                    <td>TTHUD26</td>
+                    <td>9.0</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

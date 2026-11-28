@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giải phương trình bậc 2</title>
+</head>
+<body>
+
+    <h2>GIẢI PHƯƠNG TRÌNH BẬC 2: ax² + bx + c = 0</h2>
+
+    <p>
+        <label for="heSoA">Nhập hệ số a:</label><br>
+        <input type="number" id="heSoA" step="any">
+    </p>
+
+    <p>
+        <label for="heSoB">Nhập hệ số b:</label><br>
+        <input type="number" id="heSoB" step="any">
+    </p>
+
+    <p>
+        <label for="heSoC">Nhập hệ số c:</label><br>
+        <input type="number" id="heSoC" step="any">
+    </p>
+
+    <p>
+        <button onclick="giaiPhuongTrinh()">Tìm nghiệm</button>
+        <button onclick="lamMoi()">Nhập lại</button>
+    </p>
+
+    <div id="khungKetQua" style="display: none;">
+        <h3>Kết quả:</h3>
+        <p id="noiDungKetQua"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

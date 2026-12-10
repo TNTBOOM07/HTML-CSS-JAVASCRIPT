@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Nhập và xuất họ tên</title>
+  </head>
+  <body>
+    <input type="text" id="ten" placeholder="Nhập họ tên" />
+    <button onclick="luu()">Xuất Họ Tên</button>
+    <p id="hienThi"></p>
+
+    <script>
+      document.getElementById("hienThi").textContent =
+        localStorage.getItem("hoTen") || "";
+
+      function luu() {
+        const ten = document.getElementById("ten").value;
+        localStorage.setItem("hoTen", ten);
+        document.getElementById("hienThi").textContent = ten;
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 40px auto;
+        max-width: 300px;
+      }
+      input,
+      button {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        box-sizing: border-box;
+      }
+    </style>
+  </head>
+  <body>
+    <form onsubmit="luuten(event)">
+      <label for="name">Họ và tên:</label>
+      <input type="text" id="name" name="name" required /><br /><br />
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required /><br /><br />
+      <label for="telephone">Số điện thoại:</label>
+      <input type="tel" id="telephone" name="telephone" required /><br /><br />
+      <label for="Date">Ngày sinh:</label>
+      <input type="date" id="Date" name="Date" required /><br /><br />
+      <button type="submit">Gửi liên hệ</button>
+      <p id="ketqua"></p>
+    </form>
+    <script>
+      function luuten(event) {
+        event.preventDefault();
+        let ten = document.getElementById("name").value;
+        localStorage.setItem("hoten", ten);
+        document.getElementById("ketqua").innerHTML =
+          "Họ và tên của bạn là: " + ten;
+        let email = document.getElementById("email").value;
+        localStorage.setItem("email", email);
+        document.getElementById("ketqua").innerHTML +=
+          "<br />Email của bạn là: " + email;
+        let telephone = document.getElementById("telephone").value;
+        localStorage.setItem("telephone", telephone);
+        document.getElementById("ketqua").innerHTML +=
+          "<br />Số điện thoại của bạn là: " + telephone;
+        let date = document.getElementById("Date").value;
+        localStorage.setItem("date", date);
+        document.getElementById("ketqua").innerHTML +=
+          "<br />Ngày sinh của bạn là: " + date;
+      }
+      window.onload = function () {
+        let ten = localStorage.getItem("hoten");
+        if (ten) {
+          document.getElementById("ketqua").innerHTML =
+            "Họ và tên của bạn là: " +
+            ten +
+            "<br />Email của bạn là: " +
+            localStorage.getItem("email") +
+            "<br />Số điện thoại của bạn là: " +
+            localStorage.getItem("telephone") +
+            "<br />Ngày sinh của bạn là: " +
+            localStorage.getItem("date");
+        }
+      };
+    </script>
+  </body>
+</html>
